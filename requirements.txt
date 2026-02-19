@@ -1,4 +1,4 @@
 streamlit
-opencv-python-headless==4.8.1.78
 numpy
 streamlit-webrtc
+opencv-python-headless>=4.10.0.82
